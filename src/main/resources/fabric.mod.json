@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"snowvisual","version":"1.0","name":"Snow Visual","environment":"client",
+"entrypoints":{"client":["snow.SnowVisual"]},"mixins":["snowvisual.mixins.json"],
+"depends":{"minecraft":"1.21.11","fabric-api":"*"}}
